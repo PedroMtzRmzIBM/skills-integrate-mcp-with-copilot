@@ -13,8 +13,25 @@
     </header>
 
     <main>
+      <section id="filters-container">
+        <h3>Browse Activities</h3>
+        <div class="filters-row">
+          <input id="search" type="search" placeholder="Search activities by name or description" />
+          <select id="category-filter">
+            <option value="">All categories</option>
+          </select>
+          <select id="sort">
+            <option value="name">Sort by name</option>
+            <option value="schedule">Sort by schedule</option>
+            <option value="availability">Sort by availability</option>
+          </select>
+        </div>
+        <div id="categories-list" class="categories-list"></div>
+      </section>
+
       <section id="activities-container">
         <h3>Available Activities</h3>
+        <p id="activity-count" class="summary-text"></p>
         <div id="activities-list">
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
